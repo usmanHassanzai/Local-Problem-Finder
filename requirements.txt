@@ -1,0 +1,14 @@
+praw
+python-dotenv
+langchain
+langchain-huggingface
+langchain-core
+pandas
+streamlit
+feedparser
+SQLAlchemy
+openpyxl
+reportlab
+fastapi
+uvicorn[standard]
+APScheduler
